@@ -1,6 +1,6 @@
-# Roast & Ready
+# Roast, Cook & Ready
 
-British roast dinner and soup planning web app.
+British meal planner with roasts, vegetarian, vegan, pescatarian and everyday dishes, soup maker recipes, adjustable ingredients and timed cooking schedules.
 
 Live site: https://burge2401.github.io/roast-and-ready/
 
