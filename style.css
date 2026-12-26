@@ -17,3 +17,5 @@ nav a.tab{text-decoration:none;display:inline-block}nav{flex-wrap:wrap}
 @media(max-width:420px){.diet-choices{grid-template-columns:repeat(2,minmax(0,1fr))}.meal-tools .primary,.meal-tools .quiet{flex:1}}
 
 .time-heading{margin-top:16px}.time-note{margin:7px 0 0}.choice-name small{display:block;font-size:12px;color:var(--muted);font-weight:500;line-height:1.25;margin-top:4px}.diet-panel .primary:disabled{opacity:.5;cursor:not-allowed}
+
+[hidden]{display:none!important}#alert>div{max-height:90vh;overflow:auto}nav{flex-wrap:wrap}.tab{text-decoration:none}.step p,.next p{overflow-wrap:anywhere}

@@ -1,8 +1,5 @@
 # Roast, Cook & Ready
 
-British meal planner with roasts, vegetarian, vegan, pescatarian and everyday dishes, soup maker recipes, adjustable ingredients, dietary and preparation/cooking time filters, and timed cooking schedules.
+Two independent web apps: traditional British meals and soup maker at the root, vegetarian, vegan and pescatarian at specialist/. Both have ingredients, preparation instructions, and separate saved meal plans and timers.
 
-Live site: https://burge2401.github.io/roast-and-ready/
-
-## Publishing workflow
-GitHub Pages automatically publishes updates to the main branch. Keep this repository current whenever app changes are made; verify the public website after publishing.
+GitHub Pages serves main. Do not merge this branch until the current cooking session is finished.
